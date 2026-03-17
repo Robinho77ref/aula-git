@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploração Espacial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #ff0000;
+        }
+        h1 {
+            color: #0080ff;
+        }
+        h2 {
+            color: #00a2ff;
+        }
+        .destaque {
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>O Clash e melhor que LOL</h1>
+
+    <p>Isso e indescutivel</p>
+
+    <img src="https://ih1.redbubble.net/image.5941755455.4343/ur,mouse_pad_small_flatlay,square,600x600.jpg">
+
+    <p><strong>Mas uma coisa</strong></p>
+    <h2>CHORO LIVRE BLZ</h2>
+    
+</body>
+</html>
