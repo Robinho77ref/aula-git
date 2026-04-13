@@ -1,0 +1,99 @@
+                PAG.1
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site</title>
+</head>
+<body>
+
+<header>
+    <h1>Bem-vindo ao meu site!</h1>
+
+        <a href="Meus hobbies.html">Meus Hobbies</a> |
+        <a href="contato.html">Contato</a>
+</header>
+    
+<main>
+    <section>
+        <h2>Sobre mim</h2>
+        <p>
+            Criei este site para falar um pouco sobre mim, mostrar o que eu gosto de fazer no meu tempo livre
+            e também deixar uma forma de entrar em contato comigo.   
+       </p>
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJib1ilC72nKL9f16GVo9Z6l6phNejtR_RCA&s" width="200" alt="minha foto">
+       <h3>Um spoiler do que eu gosto</h3>
+   
+   
+    </section>
+</main>
+
+</body>
+</html>
+                     PAG.2
+<html>
+<head>
+    <title>Meus Hobbies</title>
+</head>
+<body>
+
+<header>
+    <h1>Coisas que eu gosto de fazer</h1>
+</header>
+
+<main>
+    <section>
+        <h2>Meus hobbies</h2>
+
+        <ul>
+            <li>Treinar karatê e melhorar minhas técnicas</li>
+            <li>Jogar videogame para relaxar</li>
+            <li>Assistir filmes e séries</li>
+        </ul>
+
+        <p>Uma imagem que representa um pouco do que eu gosto:</p>
+        <img src="c:\Users\202530032933\Downloads\WhatsApp Image 2026-04-13 at 14.30.49.jpeg" alt="minha foto" width="200">
+    </section>
+
+    <p><a href="home.html">Voltar para a página inicial</a></p>
+    <a href="contato.html">ir para a pagina Contato<a></p>
+</main>
+
+</body>
+</html>
+
+               PAG.3
+<html>
+<head>
+    <title>Contato</title>
+</head>
+<body>
+
+<header>
+    <h1>Fale comigo</h1>
+</header>
+
+<main>
+    <section>
+        <h2>Entre em contato</h2>
+
+        <p>Se quiser falar comigo, é só preencher o formulário abaixo:</p>
+
+        <form>
+            <label>Nome:</label><br>
+            <input type="text" name="nome"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Mensagem:</label><br>
+            <textarea name="mensagem"></textarea><br><br>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+
+    <p><a href="home.html">Voltar para a página inicial</a></p>
+</main>
+
+</body>
+</html>
